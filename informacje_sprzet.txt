@@ -1,0 +1,6 @@
+Procesor: Intel Core i7-11700 (11. generacja) @ 2.50 GHz
+Pamięć RAM: 32 GB
+Dysk:
+- SSD NVMe 932 GB (C:)
+- SSD NVMe 239 GB (F:)
+System operacyjny: Windows 11
